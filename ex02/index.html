@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <div class="article-body">
+                        <p>**Title:**</p>
+        <p>*When a 200‑metre Slip‑Up Almost Sank the Pitch: How a Drone Map Saved the Day in Amman*</p>
+        <br>
+        <p>**Introduction:**</p>
+        <p>One hour before the client’s big reveal, a tiny coordinate‑system typo sent a freshly stitched drone map of a downtown construction site drifting two city blocks off its true spot. While the client paced the lobby, the lone GIS specialist raced through gigabytes of imagery, chased down ground‑control points, and rewrote the projection on the fly—literally. With a four‑minute buffer left, the corrected map rolled onto the screen, reminding everyone that in geospatial work a single setting can relocate an entire neighbourhood.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>

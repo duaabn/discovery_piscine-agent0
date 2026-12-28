@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Drone Map Slip Saves the Day: 200‑Meter Misplacement Fixed Seconds Before Pitch</p>
+            <br>
+            <p>The team’s confidence turned to panic when a freshly stitched drone orthomosaic showed a new construction site perched two city blocks away from its true spot. With the client already seated in the lobby, the geospatial crew had less than an hour to locate the invisible error and pull the map back into reality.</p>
+            <br>
+            <p>It began three days earlier, when a small crew of drone pilots and GIS analysts spent relentless hours over Amman’s dusty outskirts, capturing gigabytes of high‑resolution imagery. The raw photos were carefully aligned using a standard coordinate system, then merged into a seamless map that would serve as the visual backbone for the client’s development proposal. All seemed ready—until a quick glance at the final product revealed the whole site displaced by roughly 200 meters.</p>
+            <br>
+            <p>The culprit was a single, easily missed setting: the projection parameter had been left at a default that referenced a different datum. The GIS specialist, who had been responsible for the final quality check, instantly recognized the symptom—ground control points (GCPs) that should have snapped onto known landmarks were instead drifting. With the clock ticking, the specialist opened the processing script, corrected the projection tag, and re‑ran the orthomosaic generation while a teammate manually cross‑checked each GCP against the city’s cadastral database.</p>
+            <br>
+            <p>Meanwhile, the project manager kept the client occupied, explaining the importance of precision in spatial data and buying precious minutes. When the corrected map finally rendered, the team projected it onto the conference screen with just four minutes left before the presentation was due to start. The client, unaware of the near‑miss, praised the crisp alignment and the clear visualization of the upcoming construction footprint.</p>
+            <br>
+            <p>“Seeing that 200‑meter shift and fixing it on the fly reminded me why we double‑check every coordinate—one tiny setting can move an entire neighborhood,” the GIS specialist reflected, still breathing hard after the adrenaline‑fueled sprint.</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Minor Coordinate Slip Shifts Whole Neighborhood, Team Saves Presentation by the Skin of Their Teeth</p>
+            <br>
+            <p>A small geospatial team in Amman discovered, with the punctuality of a Swiss watch, that their freshly stitched drone map had misplaced an entire construction site by 200 metres. The revelation arrived precisely one hour before a major client presentation, prompting a brief interlude of professional calm. The incident underscores how a single setting can, quite literally, move a neighborhood.</p>
+            <br>
+            <p>The team had spent three days battling dusty winds and processing gigabytes of aerial imagery, a routine that now seemed oddly reminiscent of a marathon of patience. Their efforts produced a map that, on paper, was flawless—until the projection error revealed itself like an unwelcome footnote. The culprit was an overlooked coordinate system setting, a detail that, in the world of geospatial work, carries the weight of a small country.</p>
+            <br>
+            <p>When the error was spotted, the GIS specialist was tasked with tracing the projection mishap, reprocessing the layers, and manually verifying each ground control point. All of this occurred while the client, already seated in the lobby, presumably rehearsed their own questions about the project's timeline. The specialist’s workflow resembled a high‑stakes game of digital Tetris, fitting corrected data into a shrinking window of time.</p>
+            <br>
+            <p>In a final act of measured efficiency, the corrected map was handed over with exactly four minutes remaining on the clock. The delivery proved, beyond any doubt, that in geospatial projects a single mis‑configured setting can indeed shift an entire neighborhood, and that teams can survive such calamities with only a sliver of time to spare.</p>
+            <br>
+            <p>“The whole episode was a delightful reminder that precision is optional until the client shows up,” said the GIS specialist with the appropriate level of detachment.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
